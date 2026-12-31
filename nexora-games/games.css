@@ -1,1 +1,1 @@
-.ngframe{display:block;width:100%;height:100%;border:0;background:#171923}
+.ngframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:#171923}
